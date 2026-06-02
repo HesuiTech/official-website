@@ -1,6 +1,6 @@
-# HesuiTech 官网
+# 杭州合燧科技有限公司官网
 
-HesuiTech 公司官网静态站点，展示 AI Link、Shop Assistant、Love Talk 三款核心产品，面向 GitHub Pages 或任意静态托管服务部署。
+杭州合燧科技有限公司官网静态站点，展示 AI Link、Shop Assistant、Love Talk 三款核心产品，面向 GitHub Pages 或任意静态托管服务部署。
 
 ## 本地预览
 
@@ -15,7 +15,7 @@ python3 -m http.server 5173
 - `index.html`：首页内容与结构
 - `styles.css`：响应式视觉样式
 - `script.js`：轻量页面脚本
-- `assets/hesuitech-avatar.png`：HesuiTech GitHub 组织头像
+- `assets/hesuitech-avatar.png`：站点图标
 
 ## 部署
 

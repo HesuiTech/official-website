@@ -328,7 +328,7 @@ p {
 .feature-grid article,
 .product-list article,
 .steps li,
-.repo-links a {
+.solution-links article {
   border: 1px solid var(--line);
   border-radius: 8px;
   background: var(--surface);
@@ -356,7 +356,7 @@ p {
 }
 
 .split,
-.repos,
+.solutions,
 .contact {
   display: grid;
   grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
@@ -405,25 +405,26 @@ p {
   font-weight: 900;
 }
 
-.repo-links {
+.solution-links {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 14px;
 }
 
-.repo-links a {
+.solution-links article {
   min-height: 132px;
   padding: 22px;
 }
 
-.repo-links strong,
-.repo-links span {
+.solution-links strong,
+.solution-links span {
   display: block;
 }
 
-.repo-links span {
+.solution-links span {
   margin-top: 10px;
   color: var(--muted);
+  line-height: 1.65;
 }
 
 .contact {
@@ -449,7 +450,7 @@ p {
 @media (max-width: 980px) {
   .hero,
   .split,
-  .repos,
+  .solutions,
   .contact {
     grid-template-columns: 1fr;
   }
@@ -494,7 +495,7 @@ p {
   .console-grid,
   .feature-grid,
   .steps,
-  .repo-links {
+  .solution-links {
     grid-template-columns: 1fr;
   }
 
